@@ -52,7 +52,7 @@ categoriesRouter.delete('/:id', async (req, res) => {
             return;
         }
 
-        if (result.status === 'has dependence') {
+        if (result.status === 'has dependencies') {
             res.status(400).send({ error: 'Cannot delete category with linked items' });
             return;
         }
